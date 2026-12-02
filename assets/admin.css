@@ -1,0 +1,29 @@
+.tsm { max-width: 980px; }
+.tsm-lead { font-size: 14px; max-width: 760px; }
+.tsm-card { background: #fff; border: 1px solid #dcdcde; border-radius: 6px; padding: 4px 20px 16px; margin: 16px 0; }
+.tsm-card h2 { display: flex; align-items: center; gap: 10px; }
+.tsm-num { display: inline-flex; align-items: center; justify-content: center; width: 26px; height: 26px; border-radius: 50%; background: #2271b1; color: #fff; font-size: 13px; }
+.tsm-steps { display: flex; flex-wrap: wrap; gap: 18px; margin: 12px 0; }
+.tsm-progress td { vertical-align: middle; }
+.tsm-step-name { width: 120px; font-weight: 600; }
+.tsm-step-text { width: 320px; color: #50575e; }
+.tsm-bar { height: 10px; background: #f0f0f1; border-radius: 5px; overflow: hidden; }
+.tsm-bar span { display: block; height: 100%; width: 0; background: #2271b1; transition: width .3s; }
+.tsm-inline { margin-left: 8px; }
+.tsm-ok { color: #008a20; }
+.tsm-warn { color: #996800; }
+.tsm-error { color: #d63638; }
+.tsm-live { margin-top: 12px; max-height: 220px; overflow: auto; background: #f6f7f7; border: 1px solid #dcdcde; border-radius: 4px; padding: 8px 10px; font: 12px/1.6 Menlo, Consolas, monospace; }
+#tsm-problems h3 { margin-top: 20px; }
+.tsm-footer { margin-top: 24px; }
+@media (max-width: 782px) {
+    .tsm-step-text { width: auto; }
+    .tsm-progress td { display: block; width: auto; }
+    /* Wide tables scroll inside their card instead of spilling off the screen. */
+    .tsm-check, #tsm-problems table { display: block; overflow-x: auto; }
+}
+.tsm-connected { font-size: 14px; display: flex; align-items: center; gap: 6px; }
+.tsm-connected .dashicons { color: #008a20; }
+.tsm-inline-form { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-bottom: 8px; }
+.tsm-danger-link { color: #b32d2e !important; }
+.tsm-label { display: block; font-weight: 600; margin-bottom: 4px; }
